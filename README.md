@@ -31,19 +31,32 @@ This project focuses on analyzing telecom customer data and predicting customer 
 ## 📂 Project Structure
 
 SKS-Customer-Churn-Prediction/
+
 │
 ├── dataset/
+
 │ └── Telco_Customer_Churn.csv
+
 ├── task1_data_preparation.py
+
 ├── task2_data_splitting.py
+
 ├── task5_model_training.py
+
 ├── task6_model_evaluation.py
+
 ├── processed_churn_data.csv
+
 ├── train_data.csv
+
 ├── test_data.csv
+
 ├── churn_model.pkl
+
 ├── correlation_heatmap.png
+
 ├── confusion_matrix.png
+
 └── roc_curve.png
 
 ## 📊 Tasks Completed
